@@ -1,0 +1,15 @@
+cluster.name: es-lab
+node.name: es01
+network.host: 0.0.0.0
+http.port: 9200
+transport.port: 9300
+
+path.data: /usr/share/elasticsearch/data
+path.logs: /usr/share/elasticsearch/logs
+
+discovery.seed_hosts: ["es01", "es02", "es03"]
+cluster.initial_master_nodes: ["es01", "es02", "es03"]
+
+bootstrap.memory_lock: true
+xpack.security.enabled: false
+xpack.security.enrollment.enabled: false
